@@ -8,7 +8,7 @@
 
 <p align="center">
 	<!-- AGE_BADGE_START -->
-  <img src="https://img.shields.io/badge/Age-22-00c2ff?style=for-the-badge" alt="Age badge" />
+  <img src="https://img.shields.io/badge/Age-23-00c2ff?style=for-the-badge" alt="Age badge" />
   <!-- AGE_BADGE_END -->
 	<img src="https://img.shields.io/badge/Role-Software%20Engineer-D4AF37?style=for-the-badge" alt="Role badge" />
 	<img src="https://img.shields.io/badge/Focus-Flutter-D4AF37?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter badge" />
@@ -34,7 +34,7 @@
 	</tr>
 	<tr>
 		<td><b>Age</b></td>
-		<td><!-- AGE_TEXT_START -->22<!-- AGE_TEXT_END --></td>
+		<td><!-- AGE_TEXT_START -->23<!-- AGE_TEXT_END --></td>
 	</tr>
 	<tr>
 		<td><b>Role</b></td>
